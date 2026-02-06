@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# drone photos (too large for git — 1.4 GB)
+/photo/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
